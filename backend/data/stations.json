@@ -1,0 +1,14 @@
+[
+  { "code": "NDLS", "name": "New Delhi" },
+  { "code": "BPL", "name": "Bhopal Junction" },
+  { "code": "MMCT", "name": "Mumbai Central" },
+  { "code": "SBC", "name": "Bangalore City" },
+  { "code": "AGC", "name": "Agra Cantt" },
+  { "code": "GWL", "name": "Gwalior" },
+  { "code": "ST", "name": "Surat" },
+  { "code": "BRC", "name": "Vadodara Junction" },
+  { "code": "RTM", "name": "Ratlam Junction" },
+  { "code": "KOTA", "name": "Kota Junction" },
+  { "code": "KPD", "name": "Katpadi Junction" },
+  { "code": "RU", "name": "Renigunta Junction" }
+]

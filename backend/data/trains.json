@@ -1,0 +1,26 @@
+[
+  {
+    "train_number": "12001",
+    "last_updated": "2025-08-22T12:30:00Z",
+    "current_station": "GWL",
+    "status": "On Time",
+    "next_station": "BPL",
+    "eta_next_station": "12:10"
+  },
+  {
+    "train_number": "12951",
+    "last_updated": "2025-08-22T12:35:00Z",
+    "current_station": "RTM",
+    "status": "Delayed by 25 mins",
+    "next_station": "KOTA",
+    "eta_next_station": "02:10"
+  },
+  {
+    "train_number": "12627",
+    "last_updated": "2025-08-22T12:40:00Z",
+    "current_station": "RU",
+    "status": "Running 10 mins late",
+    "next_station": "BPL",
+    "eta_next_station": "17:40"
+  }
+]
